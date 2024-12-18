@@ -73,13 +73,13 @@ Once started, the bot will:
 - Read the schedule from your configuration.
 - Post trivia reminders or questions on Twitter (if configured).
 
-## Roadmap  
-- 
-***
-Basic scheduling functionality.  
-- Integration with Twitter API.  
-- Add support for other platforms.  
-- Allow customization of trivia question formats.  
+## Roadmap    
+- [x] Basic scheduling functionality.  
+- [x] Integration with Twitter API.  
+- [ ] Add support for other platforms.  
+- [ ] Allow customization of trivia question formats.  
+
+---
 
 ## Contributing  
 We welcome contributions! To get started:
